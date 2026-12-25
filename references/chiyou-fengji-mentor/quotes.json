@@ -1,0 +1,1110 @@
+[
+  {
+    "id": "A-Q01",
+    "file": "持有封基2025年.pdf",
+    "page": 2,
+    "quote": "而且投资的目的，是使得自己生活更加美好，而不是相反。",
+    "raw_quote": "而且投资的目的，是使得自己生活更加美好，而不是相反。",
+    "start": 622,
+    "end": 648,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "投资要使生活更加美好——2024年投资总结暨 2025年展望  xueqiu.com 2025-01-01 17:42"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q02",
+    "file": "持有封基2026年.pdf",
+    "page": 2,
+    "quote": "整体大幅度跑赢的关键不在牛市，而在熊市",
+    "raw_quote": "整体大幅度跑赢的关键不在牛市，而在熊市",
+    "start": 60,
+    "end": 79,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "作者回顾自身历史收益；非未来保证。"
+  },
+  {
+    "id": "A-Q03",
+    "file": "持有封基2026年.pdf",
+    "page": 2,
+    "quote": "除了5年股票策略外，其他14年我都投资了小众类的“四大金刚”：封闭基金、纯债、分级A、可转债。",
+    "raw_quote": "除了 5年股票策略外，其他 14年我都投资了小众类的“四大金\n刚”：封闭基金、纯债、分级 A、可转债。",
+    "start": 415,
+    "end": 466,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "历史工具，不代表当前均可交易。"
+  },
+  {
+    "id": "A-Q04",
+    "file": "持有封基2026年.pdf",
+    "page": 3,
+    "quote": "我花费了好几个月的时间回测了可转债，得到了一个结论：可转债在当时的价值要远远超过茅台。",
+    "raw_quote": "我花费了好几个月的时间回测了可转债，\n得到了一个结论：可转债在当时的价值要远远超过茅台。",
+    "start": 317,
+    "end": 361,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "2021年的相对价值判断，不能外推今天。"
+  },
+  {
+    "id": "A-Q05",
+    "file": "持有封基2026年.pdf",
+    "page": 3,
+    "quote": "我这点资金在可转债里还可以通过轮动获得超额收益，而段老师巨量的资金肯定进出不方便。",
+    "raw_quote": "我这点资金在可转债里还可以通过轮动获\n得超额收益，而段老师巨量的资金肯定进出不方便。",
+    "start": 502,
+    "end": 544,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q06",
+    "file": "持有封基2026年.pdf",
+    "page": 4,
+    "quote": "选择适合小散的品种的相对保守的策略，是我19年来大幅度跑赢沪深300指数的根本原因，同时也是牛市特别是大牛市收益平庸的原因",
+    "raw_quote": "选择适合小散的品种的相对保守的策略，是我\n19年来大幅度跑赢沪深 300指数的根本原因，同时也是牛市特别是\n大牛市收益平庸的原因",
+    "start": 176,
+    "end": 240,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q07",
+    "file": "持有封基2026年.pdf",
+    "page": 5,
+    "quote": "几个月前做了一次重大修正，把原来的固定阈值改成自动的浮动阈值，这个阈值是一个一次方程，和全市场的中位数有关",
+    "raw_quote": "几个月前做了一次重大修正，把原来的\n固定阈值改成自动的浮动阈值，这个阈值是一个一次方程，和全市\n场的中位数有关",
+    "start": 114,
+    "end": 169,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "此处没有给出方程系数；不能补造。"
+  },
+  {
+    "id": "A-Q08",
+    "file": "持有封基2026年.pdf",
+    "page": 5,
+    "quote": "关键是历史的高点和低点都是历史的而不是未来的。",
+    "raw_quote": "关键是历史的高点和低点都是历史的而不是未来的。",
+    "start": 426,
+    "end": 449,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q09",
+    "file": "持有封基2026年.pdf",
+    "page": 6,
+    "quote": "这样我的投资就很简单了，只对标可转债等权指数，力争一年跑赢10个点",
+    "raw_quote": "这样我的投资就很简单了，只对标可转债等权指数，力争一年\n跑赢 10个点",
+    "start": 143,
+    "end": 178,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "个人目标不是承诺；原文说明未完全达到。"
+  },
+  {
+    "id": "A-Q10",
+    "file": "持有封基2026年.pdf",
+    "page": 7,
+    "quote": "不排斥学习每一个投资大师，但不要盲目，即使面对巴菲特也是这样。",
+    "raw_quote": "不排斥学习每一个投资大师，但不要盲目，即使面对巴菲特也\n是这样。",
+    "start": 0,
+    "end": 32,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q11",
+    "file": "持有封基2026年.pdf",
+    "page": 7,
+    "quote": "用宽度替代深度，用分散替代集中。至少适合我们大部分小散。",
+    "raw_quote": "用宽度替代深度，用分散替代集中。至少适合我们大部分小散。",
+    "start": 113,
+    "end": 141,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q12",
+    "file": "持有封基2026年.pdf",
+    "page": 7,
+    "quote": "遇到问题多找自己的原因，不要抱怨，抱怨不解决任何问题。",
+    "raw_quote": "遇到问题多找自己的原因，不要抱怨，抱怨不解决任何问题。",
+    "start": 61,
+    "end": 88,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q13",
+    "file": "持有封基2023年.pdf",
+    "page": 623,
+    "quote": "当然其中的过度拟合、过去不能完全代表将来等等一系列量化中的坑，绝大部分我都是用真金白银踩过。",
+    "raw_quote": "当然其中的过度拟合、过去不能完全代表将来等等一系\n列量化中的坑，绝大部分我都是用真金白银踩过。",
+    "start": 126,
+    "end": 173,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 621,
+      "text": "影响我投资思想的一场大讨论  xueqiu.com 2023-11-24 17:35"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q14",
+    "file": "持有封基2021年.pdf",
+    "page": 388,
+    "quote": "第一就是放弃了寻找一个普遍适用的策略",
+    "raw_quote": "第一就是放弃了寻找一个普遍适用的策略",
+    "start": 465,
+    "end": 483,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 388,
+      "text": "降准真的来了 ， 但我还是抱着这两个品种  xueqiu.com 2021-07-09 21:03"
+    },
+    "source_flags": [],
+    "note": "上下文是转债样本规模变化；不是否定所有方法。"
+  },
+  {
+    "id": "A-Q15",
+    "file": "持有封基2021年.pdf",
+    "page": 388,
+    "quote": "第三加上了宁稳网里的剩余年限、余额/股本、股票市值、弹性等因子",
+    "raw_quote": "第三加上了宁稳网里的剩余年限、余额/股本、股票市值、弹性\n等因子",
+    "start": 666,
+    "end": 698,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 388,
+      "text": "降准真的来了 ， 但我还是抱着这两个品种  xueqiu.com 2021-07-09 21:03"
+    },
+    "source_flags": [],
+    "note": "历史因子说明，不是完整最新模型。"
+  },
+  {
+    "id": "A-Q16",
+    "file": "持有封基2026年.pdf",
+    "page": 94,
+    "quote": "有网友问是否有行业因子或者动量因子等，其实我都没有，选到这些完全是其他因素导致的。",
+    "raw_quote": "有网友问是否有行\n业因子或者动量因子等，其实我都没有，选到这些完全是其他因素\n导致的。",
+    "start": 49,
+    "end": 92,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 93,
+      "text": "今天的反弹是否能持续？  xueqiu.com 2026-03-10 19:29"
+    },
+    "source_flags": [],
+    "note": "区分研究指数的因子与作者自用转债因子。"
+  },
+  {
+    "id": "A-Q17",
+    "file": "持有封基2025年.pdf",
+    "page": 530,
+    "quote": "它的割肉理由并不是亏损了2%更不是亏损了8%，而是通过一系列多因子的综合比较",
+    "raw_quote": "它的割肉理由并不是亏\n损了 2%更不是亏损了 8%，而是通过一系列多因子的综合比较",
+    "start": 365,
+    "end": 406,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 529,
+      "text": "量化需要止损吗？  xueqiu.com 2025-12-02 16:37"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q18",
+    "file": "持有封基2026年.pdf",
+    "page": 110,
+    "quote": "虽然我错失了三房转债的连续上涨，但我觉得按照重大利空最快止损的原则，我并没有做错。",
+    "raw_quote": "虽然我错失了\n三房转债的连续上涨，但我觉得按照重大利空最快止损的原则，我\n并没有做错。",
+    "start": 304,
+    "end": 347,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 109,
+      "text": "三房转债和投资中的纠错  xueqiu.com 2026-03-18 17:52"
+    },
+    "source_flags": [],
+    "note": "重大事件风险例外；不能把排名规则理解为永不止损。"
+  },
+  {
+    "id": "A-Q19",
+    "file": "持有封基2026年.pdf",
+    "page": 110,
+    "quote": "不要根据最近发生的一个个案去做所谓的修正",
+    "raw_quote": "不要根据最近发生的一个个案去做所谓的修正",
+    "start": 527,
+    "end": 547,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 109,
+      "text": "三房转债和投资中的纠错  xueqiu.com 2026-03-18 17:52"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q20",
+    "file": "持有封基2026年.pdf",
+    "page": 90,
+    "quote": "这就是计划你的操作，操作你的计划。",
+    "raw_quote": "这就是计划你的操作，操作你的计划。",
+    "start": 159,
+    "end": 176,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 89,
+      "text": "计划你的操作 ， 操作你的计划  xueqiu.com 2026-03-05 17:02"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q21",
+    "file": "持有封基2026年.pdf",
+    "page": 90,
+    "quote": "不是说浮亏了20%不能止损，而是在做这个操作前要做一次回测。",
+    "raw_quote": "不是说浮亏了 20%不能止损，而是在做这个操作前要做一次回\n测。",
+    "start": 336,
+    "end": 368,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 89,
+      "text": "计划你的操作 ， 操作你的计划  xueqiu.com 2026-03-05 17:02"
+    },
+    "source_flags": [],
+    "note": "后文允许没有回测能力时至少事先估算；非要求无限等待风险处理。"
+  },
+  {
+    "id": "A-Q22",
+    "file": "持有封基2025年.pdf",
+    "page": 336,
+    "quote": "所以现在我持有的20只可转债，排名第一的仓位和排名二十的仓位都是一样的。",
+    "raw_quote": "所以现在我持有的 20只可转债，排名第一的仓位和排名二十的\n仓位都是一样的。",
+    "start": 644,
+    "end": 682,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 334,
+      "text": "我在投资上犯过的错（下）  xueqiu.com 2025-08-03 11:26"
+    },
+    "source_flags": [],
+    "note": "此时的个人等权实践；不是人人必须持20只。"
+  },
+  {
+    "id": "A-Q23",
+    "file": "持有封基2025年.pdf",
+    "page": 336,
+    "quote": "回想起来，当年买这3只债券的时候，还是贪心，因为按照当时的价格计算，如果正常兑付，16华夏02的收益要比其他2只高，所以仓位不平均了。",
+    "raw_quote": "回想起来，当年买这 3只债券的时候，\n还是贪心，因为按照当时的价格计算，如果正常兑付，16华夏 02\n的收益要比其他 2只高，所以仓位不平均了。",
+    "start": 570,
+    "end": 642,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 334,
+      "text": "我在投资上犯过的错（下）  xueqiu.com 2025-08-03 11:26"
+    },
+    "source_flags": [],
+    "note": "同一发行人多券不等于发行人风险分散；仍有兑付尾款。"
+  },
+  {
+    "id": "A-Q24",
+    "file": "持有封基2022年.pdf",
+    "page": 283,
+    "quote": "其实这样的策略有个前提，就是不发生违约这样极端的情况。",
+    "raw_quote": "其实这\n样的策略有个前提，就是不发生违约这样极端的情况。",
+    "start": 108,
+    "end": 136,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 282,
+      "text": "可转债策略 2——按照最低价格轮动  xueqiu.com 2022-06-06 10:59"
+    },
+    "source_flags": [],
+    "note": "作者限定低价轮动历史结果；原文当时尚无可转债违约的说法过时。"
+  },
+  {
+    "id": "A-Q25",
+    "file": "持有封基2024年.pdf",
+    "page": 89,
+    "quote": "这只是给低风险投资者的一个选择而已，也不代表100%赚钱。",
+    "raw_quote": "这只是\n给低风险投资者的一个选择而已，也不代表100%赚钱。",
+    "start": 579,
+    "end": 609,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 88,
+      "text": "跌出来的低风险机会 xueqiu.com2024-02-1816:52"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q26",
+    "file": "持有封基2024年.pdf",
+    "page": 89,
+    "quote": "因为按照过去的经验，虽然没有任何文件规定，但对于5万以下小额债，很多违约债还是刚兑的居多。",
+    "raw_quote": "因为按照过去的经验，虽然没有任何文件规定，但对于5 万以下小额\n债，很多违约债还是刚兑的居多。",
+    "start": 400,
+    "end": 447,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 88,
+      "text": "跌出来的低风险机会 xueqiu.com2024-02-1816:52"
+    },
+    "source_flags": [],
+    "note": "不可靠的历史经验；绝不可转成5万元刚兑保证，2025年又出现10万元口径。"
+  },
+  {
+    "id": "A-Q27",
+    "file": "持有封基2020年.pdf",
+    "page": 189,
+    "quote": "2、杠杆不用。",
+    "raw_quote": "2、杠杆不用。",
+    "start": 476,
+    "end": 483,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 189,
+      "text": "建立个人的投资负面清单 xueqiu.com 2020-05-31 12:36"
+    },
+    "source_flags": [],
+    "note": "同页承认历史上用过最高三倍债券正回购；不是终身没有杠杆。"
+  },
+  {
+    "id": "A-Q28",
+    "file": "持有封基2020年.pdf",
+    "page": 189,
+    "quote": "不是什么钱都要去赚的。",
+    "raw_quote": "不是什么钱都要去赚的。",
+    "start": 464,
+    "end": 475,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 189,
+      "text": "建立个人的投资负面清单 xueqiu.com 2020-05-31 12:36"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q29",
+    "file": "持有封基2021年.pdf",
+    "page": 523,
+    "quote": "套住了还可以死扛，但加了杠杆就不一样了，越跌杠杆越重。",
+    "raw_quote": "套住了还可以死扛，但加了杠杆就不一样了，越跌杠杆越重。",
+    "start": 405,
+    "end": 432,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 523,
+      "text": "能抄底吗？  xueqiu.com 2021-09-15 22:01"
+    },
+    "source_flags": [],
+    "note": "描述杠杆放大损失，不认可无条件死扛。"
+  },
+  {
+    "id": "A-Q30",
+    "file": "持有封基2018年.pdf",
+    "page": 83,
+    "quote": "所以这5.61%的折价也不是没风险的，万一跌幅超过5.61%，那么套利就失败了。",
+    "raw_quote": "所以\n这 5.61%的折价也不是没风险的，万一跌幅超过 5.61%，那么套利就\n失败了。",
+    "start": 625,
+    "end": 669,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 83,
+      "text": "利欧转债为何大涨？  xueqiu.com 2018-11-14 16:39"
+    },
+    "source_flags": [],
+    "note": "利欧历史转股套利；隔夜股价与交易成本风险。"
+  },
+  {
+    "id": "A-Q31",
+    "file": "持有封基2018年.pdf",
+    "page": 21,
+    "quote": "场外定投有个最大的优势就是自动扣款。",
+    "raw_quote": "场外定投有个最大的优势就是自动扣款。",
+    "start": 264,
+    "end": 282,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 19,
+      "text": "手工定投和自动定投  xueqiu.com 2018-10-08 06:04"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q32",
+    "file": "持有封基2019年.pdf",
+    "page": 74,
+    "quote": "追求最低的PE可能会轮到坑里出不了。特别是行业指数有周期性的。",
+    "raw_quote": "追求最低的 PE可能会轮到坑里出不了。特别是行业指数有周期性的。",
+    "start": 733,
+    "end": 765,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 74,
+      "text": "再说如何用 PE和 ROE选择指数基金  xueqiu.com 2019-03-31 13:23"
+    },
+    "source_flags": [
+      "possible_missing_figure_or_table"
+    ],
+    "note": ""
+  },
+  {
+    "id": "A-Q33",
+    "file": "持有封基2019年.pdf",
+    "page": 88,
+    "quote": "具有长期稳定的ROE只能选出好公司，而不能选出好价格。",
+    "raw_quote": "具有长期稳定的ROE只能选出好公司，而不\n能选出好价格。",
+    "start": 798,
+    "end": 826,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 87,
+      "text": "从量化看巴菲特的价值投资在 A股的可行性  xueqiu.com 2019-04-28 09:27"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q34",
+    "file": "持有封基2019年.pdf",
+    "page": 217,
+    "quote": "简化起见没有考虑冲击成本和佣金。",
+    "raw_quote": "简化起见没有考虑冲击成本和佣金。",
+    "start": 376,
+    "end": 392,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 217,
+      "text": "详说再平衡模板  xueqiu.com 2019-09-16 13:22"
+    },
+    "source_flags": [],
+    "note": "再平衡模板的模型限制，不能把其收益直接作为可实现收益。"
+  },
+  {
+    "id": "A-Q35",
+    "file": "持有封基2019年.pdf",
+    "page": 217,
+    "quote": "使用者可以根据自己的情况，选择合适自己的品种和参数。",
+    "raw_quote": "使用者可以根据自己的情况，选择合适自己的\n品种和参数。",
+    "start": 1023,
+    "end": 1050,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 217,
+      "text": "详说再平衡模板  xueqiu.com 2019-09-16 13:22"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q36",
+    "file": "持有封基2025年.pdf",
+    "page": 1,
+    "quote": "这次择时带来的代价是我大概跑输了4%左右",
+    "raw_quote": "这次择时带来的代价是我大概跑输了 4%左右",
+    "start": 508,
+    "end": 529,
+    "topics": [
+      "psychology"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "投资要使生活更加美好——2024年投资总结暨 2025年展望  xueqiu.com 2025-01-01 17:42"
+    },
+    "source_flags": [],
+    "note": "2024年4月离开转债的反例，不能说从未择时。"
+  },
+  {
+    "id": "A-Q37",
+    "file": "持有封基2025年.pdf",
+    "page": 2,
+    "quote": "最终在7月份挪出了一部分资金，当时也正好要用钱。",
+    "raw_quote": "最终在 7月份挪出了一部分资金，当时也\n正好要用钱。",
+    "start": 104,
+    "end": 130,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "投资要使生活更加美好——2024年投资总结暨 2025年展望  xueqiu.com 2025-01-01 17:42"
+    },
+    "source_flags": [],
+    "note": "家庭资金需求可以先于满仓轮动。"
+  },
+  {
+    "id": "A-Q38",
+    "file": "持有封基2025年.pdf",
+    "page": 3,
+    "quote": "如果是大牛市，认可可转债跑输；如果是震荡市，力争不亏；如果是大熊市，争取不亏。",
+    "raw_quote": "如果是大牛市，认可可转债跑输；如果是\n震荡市，力争不亏；如果是大熊市，争取不亏。",
+    "start": 591,
+    "end": 631,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "投资要使生活更加美好——2024年投资总结暨 2025年展望  xueqiu.com 2025-01-01 17:42"
+    },
+    "source_flags": [],
+    "note": "目标用词力争/争取，不等于不会亏。"
+  },
+  {
+    "id": "A-Q39",
+    "file": "持有封基2025年.pdf",
+    "page": 523,
+    "quote": "一般需要满足两个条件，第一是排名差相当大，比如超过5-10，或者价格超过阈值比较多，比如说1-2元，有机会换仓。第二是我正好有空",
+    "raw_quote": "一般需要满足两个条件，第一\n是排名差相当大，比如超过 5-10，或者价格超过阈值比较多，比如\n说 1-2元，有机会换仓。第二是我正好有空",
+    "start": 14,
+    "end": 82,
+    "topics": [
+      "investment-strategy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 522,
+      "text": "再次杀溢价  xueqiu.com 2025-11-27 20:21"
+    },
+    "source_flags": [],
+    "note": "历史举例，不是当前交易参数。"
+  },
+  {
+    "id": "A-Q40",
+    "file": "持有封基2023年.pdf",
+    "page": 171,
+    "quote": "历史上超过连续下跌6天的多的是，根据回测，2018年以后小市值策略的最大回撤高达30%，波动比可转债大很多，所以我也只有10%多一点的仓位。",
+    "raw_quote": "历史上超过连续下跌 6天的多的是，根据回测，\n2018 年以后小市值策略的最大回撤高达 30%，波动比可转债大很多，\n所以我也只有 10%多一点的仓位。",
+    "start": 110,
+    "end": 186,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 170,
+      "text": "今天大小票背道而驰  xueqiu.com 2023-03-30 17:53"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q41",
+    "file": "持有封基2021年.pdf",
+    "page": 167,
+    "quote": "哪怕我外出的时候天天涨，都是只有统计规律没有因果关系的。",
+    "raw_quote": "哪怕我外出的时候天天涨，都是只有统计\n规律没有因果关系的。",
+    "start": 115,
+    "end": 144,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 167,
+      "text": "其实真没有最好的办法  xueqiu.com 2021-03-23 00:08"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q42",
+    "file": "持有封基2026年.pdf",
+    "page": 4,
+    "quote": "从3月18日到4月7日跌了8.50%",
+    "raw_quote": "从 3月18日到 4月 7日跌了8.50%",
+    "start": 370,
+    "end": 391,
+    "topics": [
+      "risk-management"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": "2025年个人账户历史最大回撤区段；不是未来损失上限。"
+  },
+  {
+    "id": "A-Q43",
+    "file": "持有封基2020年.pdf",
+    "page": 68,
+    "quote": "如果是升息周期，如此高的修正久期也像高杠杆一样会导致债券的价格加速下跌",
+    "raw_quote": "如果是升息周\n期，如此高的修正久期也像高杠杆一样会导致债券的价格加速下跌",
+    "start": 398,
+    "end": 434,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 67,
+      "text": "降息周期买债券 xueqiu.com 2020-03-08 15:28"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q44",
+    "file": "持有封基2025年.pdf",
+    "page": 2,
+    "quote": "我的收益率一直是按照业界最通行的基金净值法计算的，也就是每天收益率的时间加权",
+    "raw_quote": "我的收益率一直是按照业界最通行的基金净值法计算的，也就\n是每天收益率的时间加权",
+    "start": 261,
+    "end": 300,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "投资要使生活更加美好——2024年投资总结暨 2025年展望  xueqiu.com 2025-01-01 17:42"
+    },
+    "source_flags": [],
+    "note": ""
+  },
+  {
+    "id": "A-Q45",
+    "file": "持有封基2021年.pdf",
+    "page": 210,
+    "quote": "宁稳网是用转债价加上转股溢价，而集思录是用转债价加上100乘上转股溢价率。",
+    "raw_quote": "宁稳网是用转债价\n加上转股溢价，而集思录是用转债价加上 100乘上转股溢价率。",
+    "start": 429,
+    "end": 468,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 210,
+      "text": "我才发现两个双低是不一样的  xueqiu.com 2021-04-12 20:50"
+    },
+    "source_flags": [],
+    "note": "先核对字段定义；不能混用价格差和百分比。"
+  },
+  {
+    "id": "A-Q46",
+    "file": "持有封基2024年.pdf",
+    "page": 1,
+    "quote": "北上资金还是净卖出。",
+    "raw_quote": "北上资金还是净卖出。",
+    "start": 403,
+    "end": 413,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "开门绿还是开门红？ xueqiu.com2024-01-0217:21"
+    },
+    "source_flags": [],
+    "note": "日评观察指标，不能据此发明北向资金买卖系统。"
+  },
+  {
+    "id": "A-Q47",
+    "file": "持有封基2022年.pdf",
+    "page": 461,
+    "quote": "看看最简单的均线策略是如何量化回测的。",
+    "raw_quote": "看看最简单的均线策略是如何量化回测的。",
+    "start": 490,
+    "end": 509,
+    "topics": [
+      "market-analysis"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 461,
+      "text": "用 excel做中证 500ETF的量化回测  xueqiu.com 2022-09-05 17:10"
+    },
+    "source_flags": [
+      "possible_missing_figure_or_table"
+    ],
+    "note": "教学案例，不等于其当期主仓使用均线择时。"
+  },
+  {
+    "id": "A-Q48",
+    "file": "持有封基2026年.pdf",
+    "page": 7,
+    "quote": "实践是检验真理的唯一标准，量化模型至少替代了我们用真金白银积累的经验。",
+    "raw_quote": "实践是检验真理的唯一标准，量化模型至少替代了我们用真金\n白银积累的经验。",
+    "start": 144,
+    "end": 180,
+    "topics": [
+      "philosophy"
+    ],
+    "kind": "original_quote",
+    "attribution": "document_author_voice_reviewed_in_context",
+    "confidence": "high",
+    "confidence_scope": "verbatim match to supplied PDF text; not independent author authentication or factual endorsement",
+    "layout_normalization": "whitespace removed only; raw_quote preserves layout",
+    "article_header_candidate": {
+      "page": 1,
+      "text": "追求稳定——2025年投资总结暨 2026年展望  xueqiu.com 2026-01-01 18:26"
+    },
+    "source_flags": [],
+    "note": ""
+  }
+]
